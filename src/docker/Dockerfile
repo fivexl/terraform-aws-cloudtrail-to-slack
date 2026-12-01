@@ -1,1 +1,1 @@
-FROM public.ecr.aws/lambda/python:3.15@sha256:b824882f15c6e74f9d21bfe779b28d08688b596699235cd529a79e1d7fd4d121
+FROM public.ecr.aws/lambda/python:3.15@sha256:ff118eaa5fb0e4a322ae28c5b8a7337f5396eaca5f34d613b904b444f8a32dc0
